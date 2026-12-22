@@ -65,7 +65,7 @@ HH_parser/
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Alexandr31rus/hh_parser.git
 cd HH_parser
 ```
 ### 2. Установить зависимости
